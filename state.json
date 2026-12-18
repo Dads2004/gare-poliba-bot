@@ -418,6 +418,8 @@
    "stato": "Aggiudicazione definitiva"
   }
  },
- "subscribers": [],
- "update_offset": 0
+ "subscribers": [
+  "541554920"
+ ],
+ "update_offset": 13069895
 }
