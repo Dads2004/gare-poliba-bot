@@ -1,6 +1,407 @@
 {
-  "initialized": false,
-  "seen": {},
-  "subscribers": [],
-  "update_offset": 0
+ "initialized": true,
+ "seen": {
+  "776": {
+   "id": "775",
+   "stato": "Inviato esito"
+  },
+  "777": {
+   "id": "776",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "778": {
+   "id": "777",
+   "stato": "Deserto"
+  },
+  "779": {
+   "id": "778",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "780": {
+   "id": "779",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "782": {
+   "id": "781",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "783": {
+   "id": "782",
+   "stato": "Inviato esito"
+  },
+  "784": {
+   "id": "783",
+   "stato": "Deserto"
+  },
+  "785": {
+   "id": "784",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "786": {
+   "id": "785",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "788": {
+   "id": "787",
+   "stato": "Scaduto"
+  },
+  "789": {
+   "id": "788",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "790": {
+   "id": "789",
+   "stato": "Inviato esito"
+  },
+  "791": {
+   "id": "790",
+   "stato": "Inviato esito"
+  },
+  "792": {
+   "id": "791",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "793": {
+   "id": "792",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "794": {
+   "id": "793",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "795": {
+   "id": "794",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "796": {
+   "id": "795",
+   "stato": "Inviato esito"
+  },
+  "797": {
+   "id": "796",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "798": {
+   "id": "797",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "799": {
+   "id": "798",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "800": {
+   "id": "799",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "801": {
+   "id": "800",
+   "stato": "Inviato esito"
+  },
+  "802": {
+   "id": "801",
+   "stato": "Inviato esito"
+  },
+  "803": {
+   "id": "802",
+   "stato": "Inviato esito"
+  },
+  "804": {
+   "id": "803",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "805": {
+   "id": "804",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "806": {
+   "id": "805",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "807": {
+   "id": "806",
+   "stato": "Annullato"
+  },
+  "808": {
+   "id": "807",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "809": {
+   "id": "808",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "810": {
+   "id": "809",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "811": {
+   "id": "810",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "812": {
+   "id": "811",
+   "stato": "Inviato esito"
+  },
+  "813": {
+   "id": "812",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "814": {
+   "id": "813",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "815": {
+   "id": "814",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "816": {
+   "id": "815",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "817": {
+   "id": "816",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "818": {
+   "id": "817",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "819": {
+   "id": "818",
+   "stato": "Inviato esito"
+  },
+  "820": {
+   "id": "819",
+   "stato": "Inviato esito"
+  },
+  "822": {
+   "id": "821",
+   "stato": "Inviato esito"
+  },
+  "824": {
+   "id": "823",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "825": {
+   "id": "824",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "826": {
+   "id": "825",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "827": {
+   "id": "826",
+   "stato": "Inviato esito"
+  },
+  "828": {
+   "id": "827",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "829": {
+   "id": "828",
+   "stato": "Inviato esito"
+  },
+  "830": {
+   "id": "829",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "831": {
+   "id": "830",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "832": {
+   "id": "831",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "833": {
+   "id": "832",
+   "stato": "Inviato esito"
+  },
+  "834": {
+   "id": "833",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "835": {
+   "id": "834",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "836": {
+   "id": "835",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "837": {
+   "id": "836",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "838": {
+   "id": "837",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "840": {
+   "id": "839",
+   "stato": "Pubblicato"
+  },
+  "841": {
+   "id": "840",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "842": {
+   "id": "841",
+   "stato": "Inviato esito"
+  },
+  "843": {
+   "id": "842",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "844": {
+   "id": "843",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "845": {
+   "id": "844",
+   "stato": "Inviato esito"
+  },
+  "846": {
+   "id": "845",
+   "stato": "Inviato esito"
+  },
+  "847": {
+   "id": "846",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "848": {
+   "id": "847",
+   "stato": "Scaduto"
+  },
+  "849": {
+   "id": "848",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "850": {
+   "id": "849",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "851": {
+   "id": "850",
+   "stato": "Inviato esito"
+  },
+  "852": {
+   "id": "851",
+   "stato": "Inviato esito"
+  },
+  "853": {
+   "id": "852",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "855": {
+   "id": "854",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "856": {
+   "id": "855",
+   "stato": "Inviato esito"
+  },
+  "857": {
+   "id": "856",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "858": {
+   "id": "857",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "859": {
+   "id": "858",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "860": {
+   "id": "859",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "862": {
+   "id": "861",
+   "stato": "Inviato esito"
+  },
+  "864": {
+   "id": "863",
+   "stato": "Inviato esito"
+  },
+  "865": {
+   "id": "864",
+   "stato": "Inviato esito"
+  },
+  "866": {
+   "id": "865",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "867": {
+   "id": "866",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "868": {
+   "id": "867",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "869": {
+   "id": "868",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "871": {
+   "id": "870",
+   "stato": "Inviato esito"
+  },
+  "872": {
+   "id": "871",
+   "stato": "Inviato esito"
+  },
+  "873": {
+   "id": "872",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "874": {
+   "id": "873",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "875": {
+   "id": "874",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "876": {
+   "id": "875",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "877": {
+   "id": "876",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "878": {
+   "id": "877",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "879": {
+   "id": "878",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "883": {
+   "id": "882",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "884": {
+   "id": "883",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "885": {
+   "id": "884",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "886": {
+   "id": "885",
+   "stato": "Aggiudicazione definitiva"
+  },
+  "887": {
+   "id": "886",
+   "stato": "Aggiudicazione definitiva"
+  }
+ },
+ "subscribers": [],
+ "update_offset": 0
 }
