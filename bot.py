@@ -277,8 +277,8 @@ def load_state() -> dict:
 def save_state(state: dict) -> None:
     seen = state.setdefault("seen", {})
     if len(seen) > MAX_SEEN:
-        tenute = sorted(seen, key=int)[-MAX_SEEN:]
-        state["seen"] = {k: seen[k] for k in tenute}
+        for k in sorted(seen, key=int)[:-MAX_SEEN]:
+            del seen[k]
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                           encoding="utf-8")
 
